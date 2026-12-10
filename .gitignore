@@ -1,4 +1,2 @@
-file.json
 __pycache__/
-*.py[cod]
-.pytest_cache/
+file.json
